@@ -29,8 +29,8 @@
     "report:lint": "node scripts/report-lint.mjs"
   },
   "devDependencies": {
-    "@types/node": "^26.5.0",
-    "typescript": "^7.0.2",
-    "vitest": "^5.0.5"
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   }
 }
